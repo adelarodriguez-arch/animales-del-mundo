@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260610103705D5MU29</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260610103705T7WNX7</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Animales del Mundo y sus Hogares</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Adela Rodriguez Requena</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto ABP para Educación Infantil de 5 años, centrado en animales y hábitats mediante aprendizaje activo.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780912971095</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq4z32p0-846tizqap</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq4z32p0-846tizqap</odePageId>
+      <odeBlockId>block-1780907015209-9n959h844</odeBlockId>
+      <blockName>BIENVENIDOS</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq4z32p0-846tizqap</odePageId>
+          <odeBlockId>block-1780907015209-9n959h844</odeBlockId>
+          <odeIdeviceId>idevice-1780907015205-5smuwbst7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>VAMOS A DESCUBRIR DE DONDE VIVEN LOS ANIMALES. <img src="{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png" title="ABP ANIMALES" width="1440" height="960" alt="ABP ANIMALES" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780907015205-5smuwbst7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>VAMOS A DESCUBRIR DE DONDE VIVEN LOS ANIMALES. <img src=\"{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png\" title=\"ABP ANIMALES\" width=\"1440\" height=\"960\" alt=\"ABP ANIMALES\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780912644213-izv4x47s2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACION DEL PROYECTO</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACION DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780912644213-izv4x47s2</odePageId>
+      <odeBlockId>block-1780912673666-4r3tfrlo3</odeBlockId>
+      <blockName></blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780912644213-izv4x47s2</odePageId>
+          <odeBlockId>block-1780912673666-4r3tfrlo3</odeBlockId>
+          <odeIdeviceId>idevice-1780912673662-sf7at8fqu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué vamos a aprender?<br />Vamos a conocer animales de distintos lugares del mundo y descubrir dónde viven.</p>
+<p>Aprenderemos que cada animal necesita un entorno adecuado para vivir y que debemos respetar y cuidar la naturaleza.</p>
+<p>Pregunta guía<br />¿Dónde viven los animales y por qué necesitan ese lugar para vivir?</p>
+<p>Áreas implicadas<br />Descubrimiento y exploración del entorno<br />Comunicación y representación de la realidad<br />Crecimiento en armonía<br />Idiomas<br />Castellano<br />Inglés básico (animal, fish, bird, jungle, desert, water)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780912673662-sf7at8fqu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué vamos a aprender?<br />Vamos a conocer animales de distintos lugares del mundo y descubrir dónde viven.</p>\n<p>Aprenderemos que cada animal necesita un entorno adecuado para vivir y que debemos respetar y cuidar la naturaleza.</p>\n<p>Pregunta guía<br />¿Dónde viven los animales y por qué necesitan ese lugar para vivir?</p>\n<p>Áreas implicadas<br />Descubrimiento y exploración del entorno<br />Comunicación y representación de la realidad<br />Crecimiento en armonía<br />Idiomas<br />Castellano<br />Inglés básico (animal, fish, bird, jungle, desert, water)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1780912644213-izv4x47s2</odePageId>
+      <odeBlockId>block-1780912861844-4vpj78867</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780912644213-izv4x47s2</odePageId>
+          <odeBlockId>block-1780912861844-4vpj78867</odeBlockId>
+          <odeIdeviceId>idevice-1780912861842-66hquyn3g</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780912861842-66hquyn3g" title="" href="{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780912861842-66hquyn3g","img_0":{"img":"{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png","thumbnail":"{{context_path}}/content/resources/b0057171-0f7c-46f3-8445-781c46b3eb9b.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780913205577-u8dojzqsq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCION DE DATOS Y CIUDADANIA DIGITAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCION DE DATOS Y CIUDADANIA DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780913205577-u8dojzqsq</odePageId>
+      <odeBlockId>block-1780913212735-cpuy2bvgp</odeBlockId>
+      <blockName>APRENDEMOS</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780913205577-u8dojzqsq</odePageId>
+          <odeBlockId>block-1780913212735-cpuy2bvgp</odeBlockId>
+          <odeIdeviceId>idevice-1780913212733-bhee2b9hd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aprendemos a usar la tecnología de forma segura<br />Cuando utilizamos tablets, ordenadores o la pizarra digital debemos hacerlo de forma responsable.</p>
+<p>Normas<br />✅ Cuidamos los dispositivos.</p>
+<p>✅ No compartimos información personal.</p>
+<p>✅ Pedimos ayuda a la maestra cuando la necesitamos.</p>
+<p>✅ Respetamos a los demás.</p>
+<p>✅ Utilizamos Internet de forma segura.</p>
+<p>Nuestro compromiso<br />Ser buenos ciudadanos digitales y utilizar la tecnología para aprender.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780913212733-bhee2b9hd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aprendemos a usar la tecnología de forma segura<br />Cuando utilizamos tablets, ordenadores o la pizarra digital debemos hacerlo de forma responsable.</p>\n<p>Normas<br />✅ Cuidamos los dispositivos.</p>\n<p>✅ No compartimos información personal.</p>\n<p>✅ Pedimos ayuda a la maestra cuando la necesitamos.</p>\n<p>✅ Respetamos a los demás.</p>\n<p>✅ Utilizamos Internet de forma segura.</p>\n<p>Nuestro compromiso<br />Ser buenos ciudadanos digitales y utilizar la tecnología para aprender.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780913309198-3cbggwd96</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780913309198-3cbggwd96</odePageId>
+      <odeBlockId>block-1780913330713-qyk66f5a5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780913309198-3cbggwd96</odePageId>
+          <odeBlockId>block-1780913330713-qyk66f5a5</odeBlockId>
+          <odeIdeviceId>idevice-1780913330710-bps9bwfr3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br />Como producto final del proyecto Crearemos un:</p>
+<p>🏆 MURAL INTERACTIVO DE LOS ANIMALES Y SUS HÁBITATS<br />Cada alumno elegirá un animal y lo colocará en el hábitat correspondiente.</p>
+<p>Después explicará:</p>
+<p>Qué animal ha elegido.<br />Dónde vive.<br />Alguna característica importante.<br />Al finalizar realizaremos una exposición para compartir todo lo aprendido.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780913330710-bps9bwfr3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br />Como producto final del proyecto Crearemos un:</p>\n<p>🏆 MURAL INTERACTIVO DE LOS ANIMALES Y SUS HÁBITATS<br />Cada alumno elegirá un animal y lo colocará en el hábitat correspondiente.</p>\n<p>Después explicará:</p>\n<p>Qué animal ha elegido.<br />Dónde vive.<br />Alguna característica importante.<br />Al finalizar realizaremos una exposición para compartir todo lo aprendido.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780913411229-v04ggyzol</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS DEL PROYECTO</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780913411229-v04ggyzol</odePageId>
+      <odeBlockId>block-1780913416803-c1r651vki</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780913411229-v04ggyzol</odePageId>
+          <odeBlockId>block-1780913416803-c1r651vki</odeBlockId>
+          <odeIdeviceId>idevice-1780913416801-lzrnjnj2s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos para aprender,</p>
+<p>Utilizaremos:</p>
+<p>- Cuentos<br />- Imágenes<br />- Vídeos educativos<br />- Canciones<br />- Juegos interactivos<br />- Tarjetas de animales</p>
+<p>RECURSOS DIGITALES.</p>
+<p>- Canva.</p>
+<p>- Wekelet </p>
+<p>- Genially </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780913416801-lzrnjnj2s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos para aprender,</p>\n<p>Utilizaremos:</p>\n<p>- Cuentos<br />- Imágenes<br />- Vídeos educativos<br />- Canciones<br />- Juegos interactivos<br />- Tarjetas de animales</p>\n<p>RECURSOS DIGITALES.</p>\n<p>- Canva.</p>\n<p>- Wekelet </p>\n<p>- Genially </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780918625315-amtlghx4k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LINEA TEMPORAL</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LINEA TEMPORAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780918625315-amtlghx4k</odePageId>
+      <odeBlockId>block-1780918627249-omr68lg80</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780918625315-amtlghx4k</odePageId>
+          <odeBlockId>block-1780918627249-omr68lg80</odeBlockId>
+          <odeIdeviceId>idevice-1780918627246-2hqqsl16b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ORGANIZAMOS EL PROYECTO</p>
+<p>SEMANA 1: ¿QUÉ SABEMOS? Y DESCUBRIMOS LOS HÁBITATS<br />Sesión 1. Asamblea inicial<br />🎯 Objetivo:<br />Conocer las ideas previas del alumnado.</p>
+<p>📝 Actividades:</p>
+<p>Conversamos sobre animales conocidos.<br />Observamos imágenes.<br />Respondemos a la pregunta guía.<br />👥 Agrupamiento:<br />Gran grupo.</p>
+<p>📍 Espacio:<br />Zona de asamblea.</p>
+<p>💻 Recursos:<br />Pizarra digital, imágenes y vídeos.</p>
+<p>📌 Producto:<br />Mural de ideas previas.</p>
+<p> <br />Sesión 2. Conocemos los hábitats<br />🎯 Objetivo:<br />Identificar distintos hábitats.</p>
+<p>📝 Actividades:</p>
+<p>Descubrimos la selva.<br />Descubrimos el océano.<br />Descubrimos el desierto.<br />Descubrimos los polos.<br />Descubrimos la granja.<br />👥 Agrupamiento:<br />Gran grupo y pequeños grupos.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>💻 Recursos:<br />Vídeos, cuentos e imágenes.</p>
+<p>📌 Producto:<br />Panel de hábitats.</p>
+<p> <br />Sesión 3. Clasificamos animales<br />🎯 Objetivo:<br />Relacionar animales y hábitats.</p>
+<p>📝 Actividades:</p>
+<p>Juego de clasificación.<br />Asociación animal-hábitat.<br />Conversación grupal.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>
+<p>📍 Espacio:<br />Rincones.</p>
+<p>📌 Producto:<br />Primer mural de clasificación.</p>
+<p> <br />🌍 SEMANA 2: INVESTIGAMOS Y EXPERIMENTAMOS<br />Sesión 4. Somos exploradores<br />🎯 Objetivo:<br />Conocer características de diferentes animales.</p>
+<p>📝 Actividades:</p>
+<p>Observación de fotografías.<br />Investigación guiada.<br />Visionado de vídeos.<br />👥 Agrupamiento:<br />Equipos cooperativos.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>💻 Herramientas:<br />Padlet o Genially.</p>
+<p>📌 Producto:<br />Ficha de descubrimientos.</p>
+<p> <br />Sesión 5. Taller creativo<br />🎯 Objetivo:<br />Representar animales mediante diferentes técnicas.</p>
+<p>📝 Actividades:</p>
+<p>Plastilina.<br />Pintura.<br />Collage.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>
+<p>📍 Espacio:<br />Taller de arte.</p>
+<p>📌 Producto:<br />Animales elaborados por el alumnado.</p>
+<p> <br />Sesión 6. English Corner<br />🎯 Objetivo:<br />Aprender vocabulario básico.</p>
+<p>📝 Actividades:</p>
+<p>Animal<br />Fish<br />Bird<br />Jungle<br />Desert<br />Water<br />👥 Agrupamiento:<br />Gran grupo.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>📌 Producto:<br />Mural bilingüe.</p>
+<p> <br />Sesión 7. Taller sensorial<br />🎯 Objetivo:<br />Experimentar diferentes entornos.</p>
+<p>📝 Actividades:</p>
+<p>Arena (desierto).<br />Agua (océano).<br />Algodón (polo).<br />Plantas (selva).<br />👥 Agrupamiento:<br />Equipos.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>📌 Producto:<br />Mesa de experimentación.</p>
+<p> <br />🎨 SEMANA 3: CREAMOS Y COMPARTIMOS<br />Sesión 8. Diseñamos el mural<br />🎯 Objetivo:<br />Preparar el producto final.</p>
+<p>📝 Actividades:</p>
+<p>Selección de animales.<br />Decoración de hábitats.<br />Organización de materiales.<br />👥 Agrupamiento:<br />Equipos cooperativos.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>📌 Producto:<br />Base del mural interactivo.</p>
+<p> <br />Sesión 9. Construimos el mural<br />🎯 Objetivo:<br />Completar el producto final.</p>
+<p>📝 Actividades:</p>
+<p>Colocar animales.<br />Relacionar cada animal con su hábitat.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>
+<p>📍 Espacio:<br />Aula.</p>
+<p>📌 Producto:<br />Mural interactivo terminado.</p>
+<p> <br />Sesión 10. Exposición final<br />🎯 Objetivo:<br />Comunicar los aprendizajes adquiridos.</p>
+<p>📝 Actividades:</p>
+<p>Presentación oral.<br />Explicación del mural.<br />Preguntas y respuestas.<br />👥 Agrupamiento:<br />Gran grupo.</p>
+<p>📍 Espacio:<br />Aula o biblioteca.</p>
+<p>📌 Producto:<br />Exposición del proyecto.</p>
+<p> <br />Sesión 11. Evaluamos<br />🎯 Objetivo:<br />Reflexionar sobre el aprendizaje.</p>
+<p>📝 Actividades:</p>
+<p>Autoevaluación.<br />Conversación final.<br />Revisión del portafolio.<br />👥 Agrupamiento:<br />Gran grupo.</p>
+<p>📍 Espacio:<br />Asamblea.</p>
+<p>📌 Producto:<br />Conclusiones del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780918627246-2hqqsl16b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ORGANIZAMOS EL PROYECTO</p>\n<p>SEMANA 1: ¿QUÉ SABEMOS? Y DESCUBRIMOS LOS HÁBITATS<br />Sesión 1. Asamblea inicial<br />🎯 Objetivo:<br />Conocer las ideas previas del alumnado.</p>\n<p>📝 Actividades:</p>\n<p>Conversamos sobre animales conocidos.<br />Observamos imágenes.<br />Respondemos a la pregunta guía.<br />👥 Agrupamiento:<br />Gran grupo.</p>\n<p>📍 Espacio:<br />Zona de asamblea.</p>\n<p>💻 Recursos:<br />Pizarra digital, imágenes y vídeos.</p>\n<p>📌 Producto:<br />Mural de ideas previas.</p>\n<p> <br />Sesión 2. Conocemos los hábitats<br />🎯 Objetivo:<br />Identificar distintos hábitats.</p>\n<p>📝 Actividades:</p>\n<p>Descubrimos la selva.<br />Descubrimos el océano.<br />Descubrimos el desierto.<br />Descubrimos los polos.<br />Descubrimos la granja.<br />👥 Agrupamiento:<br />Gran grupo y pequeños grupos.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>💻 Recursos:<br />Vídeos, cuentos e imágenes.</p>\n<p>📌 Producto:<br />Panel de hábitats.</p>\n<p> <br />Sesión 3. Clasificamos animales<br />🎯 Objetivo:<br />Relacionar animales y hábitats.</p>\n<p>📝 Actividades:</p>\n<p>Juego de clasificación.<br />Asociación animal-hábitat.<br />Conversación grupal.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>\n<p>📍 Espacio:<br />Rincones.</p>\n<p>📌 Producto:<br />Primer mural de clasificación.</p>\n<p> <br />🌍 SEMANA 2: INVESTIGAMOS Y EXPERIMENTAMOS<br />Sesión 4. Somos exploradores<br />🎯 Objetivo:<br />Conocer características de diferentes animales.</p>\n<p>📝 Actividades:</p>\n<p>Observación de fotografías.<br />Investigación guiada.<br />Visionado de vídeos.<br />👥 Agrupamiento:<br />Equipos cooperativos.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>💻 Herramientas:<br />Padlet o Genially.</p>\n<p>📌 Producto:<br />Ficha de descubrimientos.</p>\n<p> <br />Sesión 5. Taller creativo<br />🎯 Objetivo:<br />Representar animales mediante diferentes técnicas.</p>\n<p>📝 Actividades:</p>\n<p>Plastilina.<br />Pintura.<br />Collage.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>\n<p>📍 Espacio:<br />Taller de arte.</p>\n<p>📌 Producto:<br />Animales elaborados por el alumnado.</p>\n<p> <br />Sesión 6. English Corner<br />🎯 Objetivo:<br />Aprender vocabulario básico.</p>\n<p>📝 Actividades:</p>\n<p>Animal<br />Fish<br />Bird<br />Jungle<br />Desert<br />Water<br />👥 Agrupamiento:<br />Gran grupo.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>📌 Producto:<br />Mural bilingüe.</p>\n<p> <br />Sesión 7. Taller sensorial<br />🎯 Objetivo:<br />Experimentar diferentes entornos.</p>\n<p>📝 Actividades:</p>\n<p>Arena (desierto).<br />Agua (océano).<br />Algodón (polo).<br />Plantas (selva).<br />👥 Agrupamiento:<br />Equipos.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>📌 Producto:<br />Mesa de experimentación.</p>\n<p> <br />🎨 SEMANA 3: CREAMOS Y COMPARTIMOS<br />Sesión 8. Diseñamos el mural<br />🎯 Objetivo:<br />Preparar el producto final.</p>\n<p>📝 Actividades:</p>\n<p>Selección de animales.<br />Decoración de hábitats.<br />Organización de materiales.<br />👥 Agrupamiento:<br />Equipos cooperativos.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>📌 Producto:<br />Base del mural interactivo.</p>\n<p> <br />Sesión 9. Construimos el mural<br />🎯 Objetivo:<br />Completar el producto final.</p>\n<p>📝 Actividades:</p>\n<p>Colocar animales.<br />Relacionar cada animal con su hábitat.<br />👥 Agrupamiento:<br />Pequeños grupos.</p>\n<p>📍 Espacio:<br />Aula.</p>\n<p>📌 Producto:<br />Mural interactivo terminado.</p>\n<p> <br />Sesión 10. Exposición final<br />🎯 Objetivo:<br />Comunicar los aprendizajes adquiridos.</p>\n<p>📝 Actividades:</p>\n<p>Presentación oral.<br />Explicación del mural.<br />Preguntas y respuestas.<br />👥 Agrupamiento:<br />Gran grupo.</p>\n<p>📍 Espacio:<br />Aula o biblioteca.</p>\n<p>📌 Producto:<br />Exposición del proyecto.</p>\n<p> <br />Sesión 11. Evaluamos<br />🎯 Objetivo:<br />Reflexionar sobre el aprendizaje.</p>\n<p>📝 Actividades:</p>\n<p>Autoevaluación.<br />Conversación final.<br />Revisión del portafolio.<br />👥 Agrupamiento:<br />Gran grupo.</p>\n<p>📍 Espacio:<br />Asamblea.</p>\n<p>📌 Producto:<br />Conclusiones del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780918832197-eyiqkbz3u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES DEL PROYECTO</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780918832197-eyiqkbz3u</odePageId>
+      <odeBlockId>block-1780918834151-hlbc9pewf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780918832197-eyiqkbz3u</odePageId>
+          <odeBlockId>block-1780918834151-hlbc9pewf</odeBlockId>
+          <odeIdeviceId>idevice-1780918834148-lc7df6ich</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 1. ¿Qué sabemos sobre los animales?<br />Objetivo<br />Conocer las ideas previas del alumnado sobre los animales y los lugares donde viven.</p>
+<p>Desarrollo<br />En la asamblea observaremos imágenes de diferentes animales y conversaremos sobre ellos.</p>
+<p>¿Qué animales conocéis?<br />¿Dónde viven?<br />¿Cuál es vuestro favorito?<br />¿Todos los animales viven en el mismo lugar?<br />Cada alumno podrá compartir sus conocimientos y experiencias.</p>
+<p>Agrupamiento<br />Gran grupo.</p>
+<p>Recursos<br />Tarjetas de animales.<br />Imágenes.<br />Pizarra digital.<br />Aprendizajes<br />Expresión oral.<br />Escucha activa.<br />Activación de conocimientos previos.<br /> <br />Actividad 2. Descubrimos los hábitats<br />Objetivo<br />Identificar diferentes hábitats y conocer sus características principales.</p>
+<p>Desarrollo<br />A través de vídeos, imágenes y cuentos conoceremos:</p>
+<p>🌴 La selva</p>
+<p>🌊 El océano</p>
+<p>🐄 La granja</p>
+<p>🏜️ El desierto</p>
+<p>❄️ Los polos</p>
+<p>Comentaremos qué animales viven en cada lugar y cuáles son sus características.</p>
+<p>Agrupamiento<br />Gran grupo y pequeños grupos.</p>
+<p>Recursos<br />Pizarra digital.<br />Vídeos educativos.<br />Cuentos.<br />Fotografías.<br />Aprendizajes<br />Observación.<br />Relación entre animal y entorno.<br />Ampliación de vocabulario.<br /> <br />Actividad 3. Clasificamos animales<br />Objetivo<br />Relacionar correctamente los animales con su hábitat.</p>
+<p>Desarrollo<br />Los alumnos recibirán tarjetas con imágenes de animales.</p>
+<p>Deberán colocarlas en el mural correspondiente:</p>
+<p>Selva<br />Océano<br />Granja<br />Desierto<br />Polo<br />Después explicarán por qué han elegido ese lugar.</p>
+<p>Agrupamiento<br />Pequeños grupos cooperativos.</p>
+<p>Recursos<br />Tarjetas plastificadas.<br />Murales.<br />Velcro.<br />Aprendizajes<br />Clasificación.<br />Pensamiento lógico.<br />Comunicación oral.<br /> <br />Actividad 4. Taller artístico<br />Objetivo<br />Representar animales mediante diferentes técnicas plásticas.</p>
+<p>Desarrollo<br />Cada alumno elaborará uno o varios animales utilizando:</p>
+<p>🎨 Pintura</p>
+<p>✂️ Collage</p>
+<p>🟡 Plastilina</p>
+<p>♻️ Material reciclado</p>
+<p>Las creaciones se utilizarán posteriormente en el mural final.</p>
+<p>Agrupamiento<br />Individual y pequeños grupos.</p>
+<p>Recursos<br />Cartulinas.<br />Pinturas.<br />Plastilina.<br />Material reciclado.<br />Aprendizajes<br />Creatividad.<br />Motricidad fina.<br />Expresión artística.<br /> <br />Actividad 5. English Corner<br />Objetivo<br />Introducir vocabulario básico relacionado con los animales y los hábitats.</p>
+<p>Desarrollo<br />Mediante canciones, juegos y flashcards aprenderemos palabras como:</p>
+<p>Animal<br />Fish<br />Bird<br />Jungle<br />Desert<br />Ocean<br />Farm<br />Water<br />Los alumnos repetirán, señalarán imágenes y participarán en juegos de asociación.</p>
+<p>Agrupamiento<br />Gran grupo.</p>
+<p>Recursos<br />Flashcards.<br />Canciones.<br />Pizarra digital.<br />Aprendizajes<br />Comprensión oral.<br />Vocabulario básico en inglés.<br /> <br />Actividad 6. Taller sensorial de hábitats<br />Objetivo<br />Experimentar las características de diferentes entornos naturales.</p>
+<p>Desarrollo<br />Se crearán mesas sensoriales con materiales relacionados con distintos hábitats:</p>
+<p>🏜️ Arena para el desierto.</p>
+<p>🌊 Agua para el océano.</p>
+<p>❄️ Algodón para los polos.</p>
+<p>🌿 Hojas y plantas para la selva.</p>
+<p>Los alumnos observarán, tocarán y describirán las sensaciones.</p>
+<p>Agrupamiento<br />Pequeños grupos.</p>
+<p>Recursos<br />Material sensorial.<br />Bandejas.<br />Elementos naturales.<br />Aprendizajes<br />Exploración sensorial.<br />Observación.<br />Descripción oral.<br /> <br />Actividad 7. Construimos nuestro mural interactivo<br />Objetivo<br />Elaborar el producto final del proyecto integrando todos los aprendizajes adquiridos.</p>
+<p>Desarrollo<br />Cada alumno seleccionará un animal trabajado durante el proyecto y lo colocará en el hábitat correspondiente dentro del mural colectivo.</p>
+<p>Posteriormente explicará:</p>
+<p>El nombre del animal.<br />El lugar donde vive.<br />Una característica importante.<br />Por qué necesita ese hábitat.<br />Entre todos construiremos un gran mural que representará la selva, el océano, la granja, el desierto y los polos.</p>
+<p>El mural será expuesto en el aula para compartirlo con otras clases y con las familias.</p>
+<p>Agrupamiento<br />Equipos cooperativos y gran grupo.</p>
+<p>Espacio<br />Aula.</p>
+<p>Recursos<br />Cartulina continua.<br />Fotografías.<br />Dibujos elaborados por el alumnado.<br />Pegatinas.<br />Velcro.<br />Material reciclado.<br />Aprendizajes<br />Relación animal-hábitat.<br />Trabajo cooperativo.<br />Expresión oral.<br />Organización de la información.<br />Respeto por las aportaciones de los compañeros.<br />Producto obtenido<br />🏆 Mural interactivo de los animales y sus hábitats.</p>
+<p> <br />Actividad 8. Exposición y evaluación final<br />Objetivo<br />Compartir los aprendizajes adquiridos y reflexionar sobre el proyecto.</p>
+<p>Desarrollo<br />Cada alumno presentará su animal al resto de compañeros explicando lo aprendido.</p>
+<p>Posteriormente realizaremos una conversación grupal sobre:</p>
+<p>Lo que más nos ha gustado.<br />Lo que hemos aprendido.<br />Lo que nos ha resultado más interesante.<br />Agrupamiento<br />Gran grupo.</p>
+<p>Recursos<br />Mural final.<br />Fotografías del proyecto.<br />Portafolio.<br />Aprendizajes<br />Comunicación oral.<br />Autoevaluación.<br />Valoración del propio aprendizaje.<br />Escucha activa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780918834148-lc7df6ich","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 1. ¿Qué sabemos sobre los animales?<br />Objetivo<br />Conocer las ideas previas del alumnado sobre los animales y los lugares donde viven.</p>\n<p>Desarrollo<br />En la asamblea observaremos imágenes de diferentes animales y conversaremos sobre ellos.</p>\n<p>¿Qué animales conocéis?<br />¿Dónde viven?<br />¿Cuál es vuestro favorito?<br />¿Todos los animales viven en el mismo lugar?<br />Cada alumno podrá compartir sus conocimientos y experiencias.</p>\n<p>Agrupamiento<br />Gran grupo.</p>\n<p>Recursos<br />Tarjetas de animales.<br />Imágenes.<br />Pizarra digital.<br />Aprendizajes<br />Expresión oral.<br />Escucha activa.<br />Activación de conocimientos previos.<br /> <br />Actividad 2. Descubrimos los hábitats<br />Objetivo<br />Identificar diferentes hábitats y conocer sus características principales.</p>\n<p>Desarrollo<br />A través de vídeos, imágenes y cuentos conoceremos:</p>\n<p>🌴 La selva</p>\n<p>🌊 El océano</p>\n<p>🐄 La granja</p>\n<p>🏜️ El desierto</p>\n<p>❄️ Los polos</p>\n<p>Comentaremos qué animales viven en cada lugar y cuáles son sus características.</p>\n<p>Agrupamiento<br />Gran grupo y pequeños grupos.</p>\n<p>Recursos<br />Pizarra digital.<br />Vídeos educativos.<br />Cuentos.<br />Fotografías.<br />Aprendizajes<br />Observación.<br />Relación entre animal y entorno.<br />Ampliación de vocabulario.<br /> <br />Actividad 3. Clasificamos animales<br />Objetivo<br />Relacionar correctamente los animales con su hábitat.</p>\n<p>Desarrollo<br />Los alumnos recibirán tarjetas con imágenes de animales.</p>\n<p>Deberán colocarlas en el mural correspondiente:</p>\n<p>Selva<br />Océano<br />Granja<br />Desierto<br />Polo<br />Después explicarán por qué han elegido ese lugar.</p>\n<p>Agrupamiento<br />Pequeños grupos cooperativos.</p>\n<p>Recursos<br />Tarjetas plastificadas.<br />Murales.<br />Velcro.<br />Aprendizajes<br />Clasificación.<br />Pensamiento lógico.<br />Comunicación oral.<br /> <br />Actividad 4. Taller artístico<br />Objetivo<br />Representar animales mediante diferentes técnicas plásticas.</p>\n<p>Desarrollo<br />Cada alumno elaborará uno o varios animales utilizando:</p>\n<p>🎨 Pintura</p>\n<p>✂️ Collage</p>\n<p>🟡 Plastilina</p>\n<p>♻️ Material reciclado</p>\n<p>Las creaciones se utilizarán posteriormente en el mural final.</p>\n<p>Agrupamiento<br />Individual y pequeños grupos.</p>\n<p>Recursos<br />Cartulinas.<br />Pinturas.<br />Plastilina.<br />Material reciclado.<br />Aprendizajes<br />Creatividad.<br />Motricidad fina.<br />Expresión artística.<br /> <br />Actividad 5. English Corner<br />Objetivo<br />Introducir vocabulario básico relacionado con los animales y los hábitats.</p>\n<p>Desarrollo<br />Mediante canciones, juegos y flashcards aprenderemos palabras como:</p>\n<p>Animal<br />Fish<br />Bird<br />Jungle<br />Desert<br />Ocean<br />Farm<br />Water<br />Los alumnos repetirán, señalarán imágenes y participarán en juegos de asociación.</p>\n<p>Agrupamiento<br />Gran grupo.</p>\n<p>Recursos<br />Flashcards.<br />Canciones.<br />Pizarra digital.<br />Aprendizajes<br />Comprensión oral.<br />Vocabulario básico en inglés.<br /> <br />Actividad 6. Taller sensorial de hábitats<br />Objetivo<br />Experimentar las características de diferentes entornos naturales.</p>\n<p>Desarrollo<br />Se crearán mesas sensoriales con materiales relacionados con distintos hábitats:</p>\n<p>🏜️ Arena para el desierto.</p>\n<p>🌊 Agua para el océano.</p>\n<p>❄️ Algodón para los polos.</p>\n<p>🌿 Hojas y plantas para la selva.</p>\n<p>Los alumnos observarán, tocarán y describirán las sensaciones.</p>\n<p>Agrupamiento<br />Pequeños grupos.</p>\n<p>Recursos<br />Material sensorial.<br />Bandejas.<br />Elementos naturales.<br />Aprendizajes<br />Exploración sensorial.<br />Observación.<br />Descripción oral.<br /> <br />Actividad 7. Construimos nuestro mural interactivo<br />Objetivo<br />Elaborar el producto final del proyecto integrando todos los aprendizajes adquiridos.</p>\n<p>Desarrollo<br />Cada alumno seleccionará un animal trabajado durante el proyecto y lo colocará en el hábitat correspondiente dentro del mural colectivo.</p>\n<p>Posteriormente explicará:</p>\n<p>El nombre del animal.<br />El lugar donde vive.<br />Una característica importante.<br />Por qué necesita ese hábitat.<br />Entre todos construiremos un gran mural que representará la selva, el océano, la granja, el desierto y los polos.</p>\n<p>El mural será expuesto en el aula para compartirlo con otras clases y con las familias.</p>\n<p>Agrupamiento<br />Equipos cooperativos y gran grupo.</p>\n<p>Espacio<br />Aula.</p>\n<p>Recursos<br />Cartulina continua.<br />Fotografías.<br />Dibujos elaborados por el alumnado.<br />Pegatinas.<br />Velcro.<br />Material reciclado.<br />Aprendizajes<br />Relación animal-hábitat.<br />Trabajo cooperativo.<br />Expresión oral.<br />Organización de la información.<br />Respeto por las aportaciones de los compañeros.<br />Producto obtenido<br />🏆 Mural interactivo de los animales y sus hábitats.</p>\n<p> <br />Actividad 8. Exposición y evaluación final<br />Objetivo<br />Compartir los aprendizajes adquiridos y reflexionar sobre el proyecto.</p>\n<p>Desarrollo<br />Cada alumno presentará su animal al resto de compañeros explicando lo aprendido.</p>\n<p>Posteriormente realizaremos una conversación grupal sobre:</p>\n<p>Lo que más nos ha gustado.<br />Lo que hemos aprendido.<br />Lo que nos ha resultado más interesante.<br />Agrupamiento<br />Gran grupo.</p>\n<p>Recursos<br />Mural final.<br />Fotografías del proyecto.<br />Portafolio.<br />Aprendizajes<br />Comunicación oral.<br />Autoevaluación.<br />Valoración del propio aprendizaje.<br />Escucha activa.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780919003466-8u2xb868m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRITERIOS DE EVALUACION</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACION</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780919003466-8u2xb868m</odePageId>
+      <odeBlockId>block-1780919006922-4jqep9fw9</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780919003466-8u2xb868m</odePageId>
+          <odeBlockId>block-1780919006922-4jqep9fw9</odeBlockId>
+          <odeIdeviceId>idevice-1780919006920-eru7em5g7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>EVALUACION.<br />A lo largo del proyecto la maestra observará cómo participa el alumnado en las diferentes actividades propuestas.</p>
+<p>La evaluación se realizará de forma continua, observando el progreso de cada niño y niña durante todo el proceso de aprendizaje.</p>
+<p>Criterios de evaluación<br />Al finalizar el proyecto el alumnado deberá ser capaz de:</p>
+<p>🌍 Conocimiento del entorno<br />Reconocer diferentes animales.<br />Identificar los principales hábitats trabajados.<br />Relacionar correctamente los animales con el entorno donde viven.<br />Comprender que cada animal necesita unas condiciones determinadas para sobrevivir.<br />🗣️ Comunicación y representación<br />Expresar oralmente información sencilla sobre los animales.<br />Utilizar vocabulario específico relacionado con el proyecto.<br />Escuchar y respetar las intervenciones de los compañeros.<br />🤝 Crecimiento en armonía<br />Participar activamente en las actividades.<br />Colaborar con el grupo.<br />Mostrar interés y respeto por los animales y la naturaleza.<br />Relación entre actividades y criterios<br />Actividad<br />Criterio de evaluación<br />Asamblea inicial<br />Expresa conocimientos previos<br />Investigación de hábitats<br />Identifica hábitats y animales<br />Clasificación<br />Relaciona animal y entorno<br />Taller artístico<br />Participa y crea producciones propias<br />English Corner<br />Comprende vocabulario básico<br />Taller sensorial<br />Explora y describe características<br />Producto final<br />Aplica los conocimientos adquiridos<br />Exposición oral<br />Comunica aprendizajes<br />Evidencias de aprendizaje<br />Durante el proyecto se recogerán evidencias como:</p>
+<p>📸 Fotografías</p>
+<p>🎨 Producciones artísticas</p>
+<p>🎤 Exposiciones orales</p>
+<p>📋 Observaciones docentes</p>
+<p>🏆 Mural final</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919006920-eru7em5g7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>EVALUACION.<br />A lo largo del proyecto la maestra observará cómo participa el alumnado en las diferentes actividades propuestas.</p>\n<p>La evaluación se realizará de forma continua, observando el progreso de cada niño y niña durante todo el proceso de aprendizaje.</p>\n<p>Criterios de evaluación<br />Al finalizar el proyecto el alumnado deberá ser capaz de:</p>\n<p>🌍 Conocimiento del entorno<br />Reconocer diferentes animales.<br />Identificar los principales hábitats trabajados.<br />Relacionar correctamente los animales con el entorno donde viven.<br />Comprender que cada animal necesita unas condiciones determinadas para sobrevivir.<br />🗣️ Comunicación y representación<br />Expresar oralmente información sencilla sobre los animales.<br />Utilizar vocabulario específico relacionado con el proyecto.<br />Escuchar y respetar las intervenciones de los compañeros.<br />🤝 Crecimiento en armonía<br />Participar activamente en las actividades.<br />Colaborar con el grupo.<br />Mostrar interés y respeto por los animales y la naturaleza.<br />Relación entre actividades y criterios<br />Actividad<br />Criterio de evaluación<br />Asamblea inicial<br />Expresa conocimientos previos<br />Investigación de hábitats<br />Identifica hábitats y animales<br />Clasificación<br />Relaciona animal y entorno<br />Taller artístico<br />Participa y crea producciones propias<br />English Corner<br />Comprende vocabulario básico<br />Taller sensorial<br />Explora y describe características<br />Producto final<br />Aplica los conocimientos adquiridos<br />Exposición oral<br />Comunica aprendizajes<br />Evidencias de aprendizaje<br />Durante el proyecto se recogerán evidencias como:</p>\n<p>📸 Fotografías</p>\n<p>🎨 Producciones artísticas</p>\n<p>🎤 Exposiciones orales</p>\n<p>📋 Observaciones docentes</p>\n<p>🏆 Mural final</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780919112872-9j1bndhuz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACION</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACION</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780919112872-9j1bndhuz</odePageId>
+      <odeBlockId>block-1780919114990-7xbm8ftjf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780919112872-9j1bndhuz</odePageId>
+          <odeBlockId>block-1780919114990-7xbm8ftjf</odeBlockId>
+          <odeIdeviceId>idevice-1780919114989-4p57sdevl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación en nuestro proyecto<br />La evaluación tendrá carácter:</p>
+<p>-Continuo.<br />-Global.<br />-Formativo.<br />-Inclusivo.<br />-Su finalidad será conocer el progreso del alumnado y mejorar el proceso de enseñanza-aprendizaje.</p>
+<p> <br />Instrumento 1: <strong>Registro Anecdótico</strong><br />¿Qué es?<br />Un documento donde la maestra recoge observaciones relevantes que se producen durante el desarrollo del proyecto.</p>
+<p>¿Qué evalúa?<br />Participación.<br />Curiosidad.<br />Expresión oral.<br />Trabajo cooperativo.<br />Relación entre animales y hábitats.<br />¿Cuándo se utiliza?<br />Durante:</p>
+<p>Asambleas.<br />Actividades de investigación.<br />Talleres.<br />Elaboración del mural.<br />Exposición final.<br />Modelo de registro<br />Alumno/a<br />Situación observada<br />Conducta observada<br />Interpretación<br />Acción educativa<br /> <br /> <br /> <br />Instrumento 2: <strong>Portafolio de aprendizaje</strong><br />¿Qué es?<br />Una recopilación de evidencias del aprendizaje de cada alumno.</p>
+<p>¿Qué incluirá?<br />Fotografías.<br />Dibujos.<br />Actividades realizadas.<br />Producciones plásticas.<br />Participación en el mural.<br />¿Qué evalúa?<br />Evolución.<br />Comprensión.<br />Creatividad.<br />Autonomía.<br />Participación.<br />Indicadores<br />□ Reconoce animales.</p>
+<p>□ Relaciona animales y hábitats.</p>
+<p>□ Participa activamente.</p>
+<p>□ Explica oralmente.</p>
+<p>□ Coopera con sus compañeros.</p>
+<p> <br />¿Cómo se analizarán los resultados?<br />La información obtenida permitirá:</p>
+<p>Detectar dificultades.<br />Diseñar apoyos específicos.<br />Adaptar actividades.<br />Mejorar futuras propuestas educativas.</p>
+<p><br />La evaluación no se utilizará únicamente para calificar, sino para acompañar y mejorar el aprendizaje.</p>
+<p> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919114989-4p57sdevl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación en nuestro proyecto<br />La evaluación tendrá carácter:</p>\n<p>-Continuo.<br />-Global.<br />-Formativo.<br />-Inclusivo.<br />-Su finalidad será conocer el progreso del alumnado y mejorar el proceso de enseñanza-aprendizaje.</p>\n<p> <br />Instrumento 1: <strong>Registro Anecdótico</strong><br />¿Qué es?<br />Un documento donde la maestra recoge observaciones relevantes que se producen durante el desarrollo del proyecto.</p>\n<p>¿Qué evalúa?<br />Participación.<br />Curiosidad.<br />Expresión oral.<br />Trabajo cooperativo.<br />Relación entre animales y hábitats.<br />¿Cuándo se utiliza?<br />Durante:</p>\n<p>Asambleas.<br />Actividades de investigación.<br />Talleres.<br />Elaboración del mural.<br />Exposición final.<br />Modelo de registro<br />Alumno/a<br />Situación observada<br />Conducta observada<br />Interpretación<br />Acción educativa<br /> <br /> <br /> <br />Instrumento 2: <strong>Portafolio de aprendizaje</strong><br />¿Qué es?<br />Una recopilación de evidencias del aprendizaje de cada alumno.</p>\n<p>¿Qué incluirá?<br />Fotografías.<br />Dibujos.<br />Actividades realizadas.<br />Producciones plásticas.<br />Participación en el mural.<br />¿Qué evalúa?<br />Evolución.<br />Comprensión.<br />Creatividad.<br />Autonomía.<br />Participación.<br />Indicadores<br />□ Reconoce animales.</p>\n<p>□ Relaciona animales y hábitats.</p>\n<p>□ Participa activamente.</p>\n<p>□ Explica oralmente.</p>\n<p>□ Coopera con sus compañeros.</p>\n<p> <br />¿Cómo se analizarán los resultados?<br />La información obtenida permitirá:</p>\n<p>Detectar dificultades.<br />Diseñar apoyos específicos.<br />Adaptar actividades.<br />Mejorar futuras propuestas educativas.</p>\n<p><br />La evaluación no se utilizará únicamente para calificar, sino para acompañar y mejorar el aprendizaje.</p>\n<p> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780919294580-uokfslw5n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ATENCION A LA DIVERSIDAD Y DUA</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ATENCION A LA DIVERSIDAD Y DUA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780919294580-uokfslw5n</odePageId>
+      <odeBlockId>block-1780919296306-tpggulxmg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780919294580-uokfslw5n</odePageId>
+          <odeBlockId>block-1780919296306-tpggulxmg</odeBlockId>
+          <odeIdeviceId>idevice-1780919296303-2qs9hr84q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Atención a la diversidad<br />Este proyecto ha sido diseñado teniendo en cuenta las características y necesidades de todo el alumnado.</p>
+<p>Las actividades podrán adaptarse según:</p>
+<p>Ritmo de aprendizaje.<br />Nivel de autonomía.<br />Necesidades educativas específicas.<br />Intereses personales.<br /> <br />Aplicación de los principios DUA<br />1. Múltiples formas de representación<br />La información se presentará mediante:</p>
+<p>📸 Imágenes.</p>
+<p>🎥 Vídeos.</p>
+<p>📚 Cuentos.</p>
+<p>🎵 Canciones.</p>
+<p>🧸 Material manipulativo.</p>
+<p>Esto facilita que cada alumno acceda a los contenidos por diferentes vías.</p>
+<p> <br />2. Múltiples formas de acción y expresión<br />El alumnado podrá demostrar lo aprendido mediante:</p>
+<p>🎤 Expresión oral.</p>
+<p>🎨 Dibujos.</p>
+<p>🦁 Clasificación de animales.</p>
+<p>🎭 Juego simbólico.</p>
+<p>🏆 Elaboración del mural.</p>
+<p> <br />3. Múltiples formas de implicación<br />Para favorecer la motivación:</p>
+<p>Actividades lúdicas.<br />Aprendizaje cooperativo.<br />Participación activa.<br />Elección de animales.<br />Experimentación sensorial.<br /> <br />Medidas de apoyo<br />Se utilizarán:</p>
+<p>✔ Apoyos visuales.</p>
+<p>✔ Modelado docente.</p>
+<p>✔ Agrupamientos flexibles.</p>
+<p>✔ Refuerzo positivo.</p>
+<p>✔ Material manipulativo.</p>
+<p>✔ Adaptación de tareas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919296303-2qs9hr84q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Atención a la diversidad<br />Este proyecto ha sido diseñado teniendo en cuenta las características y necesidades de todo el alumnado.</p>\n<p>Las actividades podrán adaptarse según:</p>\n<p>Ritmo de aprendizaje.<br />Nivel de autonomía.<br />Necesidades educativas específicas.<br />Intereses personales.<br /> <br />Aplicación de los principios DUA<br />1. Múltiples formas de representación<br />La información se presentará mediante:</p>\n<p>📸 Imágenes.</p>\n<p>🎥 Vídeos.</p>\n<p>📚 Cuentos.</p>\n<p>🎵 Canciones.</p>\n<p>🧸 Material manipulativo.</p>\n<p>Esto facilita que cada alumno acceda a los contenidos por diferentes vías.</p>\n<p> <br />2. Múltiples formas de acción y expresión<br />El alumnado podrá demostrar lo aprendido mediante:</p>\n<p>🎤 Expresión oral.</p>\n<p>🎨 Dibujos.</p>\n<p>🦁 Clasificación de animales.</p>\n<p>🎭 Juego simbólico.</p>\n<p>🏆 Elaboración del mural.</p>\n<p> <br />3. Múltiples formas de implicación<br />Para favorecer la motivación:</p>\n<p>Actividades lúdicas.<br />Aprendizaje cooperativo.<br />Participación activa.<br />Elección de animales.<br />Experimentación sensorial.<br /> <br />Medidas de apoyo<br />Se utilizarán:</p>\n<p>✔ Apoyos visuales.</p>\n<p>✔ Modelado docente.</p>\n<p>✔ Agrupamientos flexibles.</p>\n<p>✔ Refuerzo positivo.</p>\n<p>✔ Material manipulativo.</p>\n<p>✔ Adaptación de tareas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780919818299-p6tuiybgf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUIA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUIA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780919818299-p6tuiybgf</odePageId>
+      <odeBlockId>block-1780919820041-hnlapv0xg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780919818299-p6tuiybgf</odePageId>
+          <odeBlockId>block-1780919820041-hnlapv0xg</odeBlockId>
+          <odeIdeviceId>idevice-1780919820038-ockhedzfp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Título<br />Animales del Mundo y sus Hogares</p>
+<p>Etapa<br />Educación Infantil</p>
+<p>Nivel<br />5 años</p>
+<p>Duración<br />3 semanas</p>
+<p>Metodología<br />Aprendizaje Basado en Proyectos (ABP)</p>
+<p> <br /><strong>Objetivos</strong><br />Conocer diferentes animales.<br />Identificar hábitats.<br />Relacionar animales y entorno.<br />Desarrollar la expresión oral.<br />Fomentar el respeto por la naturaleza.<br />Participar en actividades cooperativas.<br /> <br /><strong>Competencias específicas</strong><br />Explorar el entorno natural.<br />Comunicar experiencias y descubrimientos.<br />Participar en situaciones de aprendizaje compartido.<br />Utilizar recursos digitales de manera guiada.<br /> <br /><strong>Relación tareas-criterios</strong><br /><br />Investigación-Identifica hábitats<br />Clasificación-Relaciona animales y entorno<br />Talleres-Participa activamente<br />Mural fina-Aplica conocimientos<br />Exposición- Comunica aprendizajes<br /> <br />Recursos<br />Materiales<br />Cartulinas.<br />Plastilina.<br />Material reciclado.<br />Tarjetas.<br />Digitales<br />PDI.<br />Tablets.<br />Vídeos.<br />Padlet.<br />Wakelet.<br /> <br />Recomendaciones metodológicas<br />Favorecer la participación.<br />Utilizar preguntas abiertas.<br />Respetar ritmos individuales.<br />Potenciar el aprendizaje cooperativo.<br />Priorizar la experimentación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919820038-ockhedzfp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Título<br />Animales del Mundo y sus Hogares</p>\n<p>Etapa<br />Educación Infantil</p>\n<p>Nivel<br />5 años</p>\n<p>Duración<br />3 semanas</p>\n<p>Metodología<br />Aprendizaje Basado en Proyectos (ABP)</p>\n<p> <br /><strong>Objetivos</strong><br />Conocer diferentes animales.<br />Identificar hábitats.<br />Relacionar animales y entorno.<br />Desarrollar la expresión oral.<br />Fomentar el respeto por la naturaleza.<br />Participar en actividades cooperativas.<br /> <br /><strong>Competencias específicas</strong><br />Explorar el entorno natural.<br />Comunicar experiencias y descubrimientos.<br />Participar en situaciones de aprendizaje compartido.<br />Utilizar recursos digitales de manera guiada.<br /> <br /><strong>Relación tareas-criterios</strong><br /><br />Investigación-Identifica hábitats<br />Clasificación-Relaciona animales y entorno<br />Talleres-Participa activamente<br />Mural fina-Aplica conocimientos<br />Exposición- Comunica aprendizajes<br /> <br />Recursos<br />Materiales<br />Cartulinas.<br />Plastilina.<br />Material reciclado.<br />Tarjetas.<br />Digitales<br />PDI.<br />Tablets.<br />Vídeos.<br />Padlet.<br />Wakelet.<br /> <br />Recomendaciones metodológicas<br />Favorecer la participación.<br />Utilizar preguntas abiertas.<br />Respetar ritmos individuales.<br />Potenciar el aprendizaje cooperativo.<br />Priorizar la experimentación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780920284193-o7v4yk61g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CREDITOS</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CREDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780920284193-o7v4yk61g</odePageId>
+      <odeBlockId>block-1780920299045-orq2vzfif</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780920284193-o7v4yk61g</odePageId>
+          <odeBlockId>block-1780920299045-orq2vzfif</odeBlockId>
+          <odeIdeviceId>idevice-1780920299043-0jmetswp8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría<br />Adela Rodríguez</p>
+<p> <br />Título del proyecto<br />Animales del Mundo y sus Hogares</p>
+<p> <br />Descripción<br />Proyecto de Aprendizaje Basado en Proyectos dirigido al alumnado de Educación Infantil de 5 años para conocer diferentes animales y los hábitats donde viven.</p>
+<p> <br />Licencia<br />Creative Commons Reconocimiento-No Comercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0)</p>
+<p> <br />Recursos utilizados<br />Imágenes:</p>
+<p>Pixabay (Licencia Pixabay)<br />Pexels (Licencia Pexels)<br />Material propio<br />Herramientas digitales:</p>
+<p>eXeLearning 3<br />Canva<br />Padlet<br />Wakelet<br /> <br />Agradecimientos<br />A las familias y al alumnado por su participación activa en el proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780920299043-0jmetswp8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría<br />Adela Rodríguez</p>\n<p> <br />Título del proyecto<br />Animales del Mundo y sus Hogares</p>\n<p> <br />Descripción<br />Proyecto de Aprendizaje Basado en Proyectos dirigido al alumnado de Educación Infantil de 5 años para conocer diferentes animales y los hábitats donde viven.</p>\n<p> <br />Licencia<br />Creative Commons Reconocimiento-No Comercial-Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0)</p>\n<p> <br />Recursos utilizados<br />Imágenes:</p>\n<p>Pixabay (Licencia Pixabay)<br />Pexels (Licencia Pexels)<br />Material propio<br />Herramientas digitales:</p>\n<p>eXeLearning 3<br />Canva<br />Padlet<br />Wakelet<br /> <br />Agradecimientos<br />A las familias y al alumnado por su participación activa en el proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
